@@ -1,4 +1,4 @@
 {
-“newest_version”:”1.0.1”,
-“force_version”:”1.0.0”
+“newest_version”:”1.0.2”,
+“force_version”:”1.0.2”
 }
