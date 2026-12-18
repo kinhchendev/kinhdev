@@ -2,5 +2,5 @@
 {
 "newest_feature":"fix bugs and update UI",
 "newest_version":"1.0.6",
-"force_version":"1.0.6"
+"force_version":"1.0.5"
 }
