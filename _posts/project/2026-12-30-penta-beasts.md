@@ -1,7 +1,7 @@
 ---
 title: Penta Beasts - game đấu thẻ bài động vật theo vòng tương khắc Ngũ Hành
 author: kinhdev
-date: 2026-12-30 10:00:00 +0700
+date: 2026-12-30 09:00:00 +0700
 categories: [Projects, Game]
 tags: [game,flutter,card-game,five-elements]
 pin: false
